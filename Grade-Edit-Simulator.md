@@ -4,7 +4,7 @@ The grade simulation utilities in Schoology Plus let you calculate impacts to yo
 What would you like to do?
 
 * [Enable grade editing](#Enabling-Grade-Editing) (start here)
-* [Set a grading scale](#Setting-Grade-Scales) (what is meant by an A, a B, etc)
+* [Set a grading scale](#Setting-Grade-Scales) (define letter grade cutoffs)
 * [Add new assignments](#Adding-New-Assignments)
 * Edit existing assignments
 * Drop an assignment
