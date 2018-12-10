@@ -8,3 +8,4 @@
   - [Sharing a Theme](Sharing-a-Theme)
   - [Creating a Theme](Creating-a-Theme)
   - [Importing a Theme](Importing-a-Theme)
+- [Grade Edit Simulator](Grade-Edit-Simulator)
