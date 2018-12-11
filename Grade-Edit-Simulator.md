@@ -76,7 +76,7 @@ Changes to the grades of existing assignments can also be simulated. To start, e
 
 ![An expanded category, with edit pencils visible](https://i.imgur.com/C83AS04.png)
 
-*Editing assignment grades works regardless of whether the teacher has enabled letter grades for individual assignments (like in the example above, which shows `A 10 / 10`, or not, where only `10 / 10` would be shown). Once grades are edited, the individual assignment's letter grade will no longer be shown.*
+*Editing assignment grades works regardless of whether the teacher has enabled letter grades for individual assignments (like in the example above, which shows `A 10 / 10`) or not (where only `10 / 10` would be shown). Once grades are edited, the individual assignment's letter grade will no longer be shown.*
 
 *You can also edit the existing grades of assignments added via Schoology Plus, which are always titled "Added Assignment," without having to delete and recreate them. Other than always being titled "Added Assignment," they behave identically to all other assignments.*
 
