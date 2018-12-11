@@ -81,6 +81,8 @@
 - Right click a class to quickly jump to a specific page or to edit that [course's settings](#course-settings)
 ### Simulated Grades
 
+For more detailed documentation about simulating grades, refer to the [grade edit simulator help page](Grade-Edit-Simulator).
+
 ![Grade Modification](https://i.imgur.com/59NzSOd.gif)
 
 *Image: Example of locally modifying a grade. Notice the change in the category and class grade.*
@@ -157,7 +159,7 @@ Schoology Plus has the following customizable settings:
 
 *Image: The theme editor interface with an example of a custom Lavender theme*
 
-Schoology Plus is equipped with a fully-featured theme editor, allowing you to create your own custom theme. The theme editor allows you to preview your changes to the interface, including colors, logos, cursors, and custom icons. To learn more about the theme editor, see the [Theme Editor Help Page](themes/README.md).
+Schoology Plus is equipped with a fully-featured theme editor, allowing you to create your own custom theme. The theme editor allows you to preview your changes to the interface, including colors, logos, cursors, and custom icons. To learn more about the theme editor, see the [Theme Editor Help Page](Theme-Editor).
 
 ## Course Options
 
