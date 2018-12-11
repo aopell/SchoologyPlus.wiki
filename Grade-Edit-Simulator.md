@@ -11,7 +11,7 @@ What would you like to do?
 * [Drop an assignment](#Dropping-Assignments)
 * [Find the grade you need on an assignment to get a desired grade](#Calculating-Minimum-Grades)
 
-## Enabling Grade Editing
+# Enabling Grade Editing
 
 To enable grade editing, first go to a grades page, either the overview with all of your grades, or a course-specific grades page.
 
@@ -25,7 +25,7 @@ Note that all grades with simulated edits have an indicator (a circled **`!`**) 
 
 ![An (!) appears next to every modified grade](https://i.imgur.com/LjPOeH4.png)
 
-## Setting Grade Scales
+# Setting Grade Scales
 
 For use in calculating minimum grades as well as in displaying letter grades next to already-existing percentages, grading scales can be set in Course Options.
 
@@ -42,7 +42,7 @@ Each grade symbol will be used for percentages greater than or equal to the defi
 
 Once the grading scale is set, you're ready to start simulating.
 
-## Adding New Assignments
+# Adding New Assignments
 
 Once grade editing is enabled, at the bottom of each category an italicized "Add Assignment" link will appear:
 
@@ -54,7 +54,7 @@ Either by clicking the edit button (the pencil) next to the dash or by clicking 
 
 Ensure the dash is selected (usually indicated by a blue highlight - if it is not, try clicking near it and pressing Ctrl+A), then type your desired grade.
 
-### Entering the Grade
+## Entering the Grade
 
 Grades are entered as `numerator / denominator`. Use a denominator of zero to simulate adding extra-credit.
 
@@ -70,7 +70,7 @@ A new assignment will appear, a new "Add Assignment" row will appear, and the ca
 
 ![Added Assignment](https://i.imgur.com/d2GjQeb.png)
 
-## Editing Existing Assignments
+# Editing Existing Assignments
 
 Changes to the grades of existing assignments can also be simulated. To start, ensure grade editing is enabled, and expand the category containing the assignment in question.
 
@@ -90,7 +90,7 @@ Changes in the assignment, category, and course grades will be shown.
 
 ![A course gradebook after editing an assignment](https://i.imgur.com/whJbAwb.png)
 
-### Assignments Without Grades
+## Assignments Without Grades
 
 Assignments without grades can also have their grades edited. Just click the edit pencil icon, type in a numeric grade to replace the dash, and press enter as normal.
 
@@ -102,13 +102,13 @@ Assignments without grades can also have their grades edited. Just click the edi
 > 
 > In these cases, when you click the edit pencil, you will still be prompted to replace the dash, but you will need to enter a numerator *and* denominator, in [the same format as when adding new assignments](#Entering-the-Grade).
 
-### Missing, Incomplete, and Excused Assignments
+## Missing, Incomplete, and Excused Assignments
 
 ![An example of an assignment with an "exception"](https://i.imgur.com/G8D5sIa.png)
 
 These assignments (with states of missing, incomplete, or excused - known as "exceptions" in Schoology lingo) are indicated by a colored hexagon taking the place of a score (full green = excused, half-filled orange = incomplete, and empty orange = missing). Their presence should not break the calculation of grades throughout the rest of the gradebook, but at this time **these assignments cannot be edited, dropped, or undropped.**
 
-## Dropping Assignments
+# Dropping Assignments
 
 "Dropping" assignments from the gradebook is a Schoology feature such that the lowest N assignments in a category won't be counted. Dropped assignments are logically equivalent to assignments that were never entered into the gradebook in the first place; dropping an assignment is logically equivalent to deleting an assignment. Dropped assignments display as having a strikethrough through the entire row.
 
@@ -124,7 +124,7 @@ To start, ensure grade editing is enabled. Either right-click the assignment in 
 > 
 > ![A Schoology Plus added assignment context menu](https://i.imgur.com/U5F5es4.png)
 
-### Dropping
+## Dropping
 
 Click "Drop." The assignment will be dropped and no longer count towards your (simulated) grade, and the course and category grade displays will update accordingly.
 
@@ -134,7 +134,7 @@ Note that the assignment now displays like any other Schoology dropped assignmen
 
 > Schoology Plus "Added Assignment" assignment entries will disappear, instead of changing to a stricken-through display, when "Delete" is clicked.
 
-### Undropping
+## Undropping
 
 Either right-click a dropped assignment or click the three-dot ("kebab") menu on the right side of its assignment row. A context menu like the following should open:
 
@@ -146,7 +146,7 @@ Click undrop. Its strikethrough line should disappear and it should be re-added 
 
 Note that even in cases where a drop is simulated (like this example), an undrop will not remove the grade modified **`!`** indicator.
 
-## Calculating Minimum Grades
+# Calculating Minimum Grades
 
 > Regardless of Schoology Plus hypothetical calculations and your unaltered Schoology cumulative average, your teacher always determines your final grade. Consult with your course syllabus to determine the grading policy that applies to you. No software is perfect; you should double-check Schoology Plus's results for important minimum grade calculations.
 >
