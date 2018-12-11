@@ -7,8 +7,8 @@ What would you like to do?
 * [Set a grading scale](#Setting-Grade-Scales) (define letter grade cutoffs)
 * [Add new assignments](#Adding-New-Assignments)
 * [Edit existing assignments](#Editing-Existing-Assignments)
-* Drop an assignment
-* Find the grade you need on an assignment to get a desired grade
+* [Drop an assignment](#Dropping-Assignments)
+* [Find the grade you need on an assignment to get a desired grade](#Calculating-Minimum-Grades)
 
 ## Enabling Grade Editing
 
@@ -106,3 +106,29 @@ Assignments without grades can also have their grades edited. Just click the edi
 ![An example of an assignment with an "exception"](https://i.imgur.com/G8D5sIa.png)
 
 These assignments (with states of missing, incomplete, or excused - known as "exceptions" in Schoology lingo) are indicated by a colored hexagon taking the place of a score (full green = excused, half-filled orange = incomplete, and empty orange = missing). Their presence should not break the calculation of grades throughout the rest of the gradebook, but at this time **these assignments cannot be edited, dropped, or undropped.**
+
+# Dropping Assignments
+
+# Calculating Minimum Grades
+
+> Regardless of Schoology Plus hypothetical calculations and your unaltered Schoology cumulative average, your teacher always determines your final grade. Consult with your course syllabus to determine the grading policy that applies to you. No software is perfect; you should double-check Schoology Plus's results for important minimum grade calculations.
+>
+> You should always try your best on high-value assignments or exams. This tool is intended to provide peace-of-mind and aid in allocating limited study time, not to encourage neglecting high-value assignments.
+
+Schoology Plus can calculate the grade you need on a single assignment (for instance, a final exam) to get (or keep) a desired overall letter grade, [as defined in Course Options](#Setting-Grade-Scales).
+
+To begin, make sure [grade editing is enabled](#Enabling-Grade-Editing).
+
+If the assignment for which you want to calculate a minimum grade does not already exist, [add it](#Adding-New-Assignments). The numerator you choose does not matter, but be sure to enter an accurate denominator.
+
+If the assignment does exist, ensure its denominator has loaded (appearing as `- / 100` or similar if it does not yet have a grade, or with a numeric score like `0 / 100` if it does have a grade).
+
+Once you have found the assignment, either click the three-dot ("kebab") menu on the right of the row or right-click the assignment. A context menu should appear. Hover over "Calculate Minimum Grade." The following should appear:
+
+![Calculate Minimum Grade context menu](https://i.imgur.com/OkBYbks.png)
+
+*(The grade options that appear are based on the grading scale set in Course Options.)*
+
+Then simply click on the desired grade (e.g. "For A", to *calculate* the *minimum grade* you need *for* an *A*). The assignment's score, and the rest of that course's gradebook, will edit to reflect the calculated minimum score you need to get that grade.
+
+![The results of calculating the minimum grade needed for an A in this course](https://i.imgur.com/TCHbvgh.png)
