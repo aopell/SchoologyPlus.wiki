@@ -1,5 +1,6 @@
-# Grade Edit Simulator
 The grade simulation utilities in Schoology Plus let you calculate impacts to your grade in various hypothetical scenarios.
+
+Note that all references to grade editing herein only refer to a local, client-side simulated grade modification. Schoology Plus cannot change your actual course grade, and all Schoology Plus grade edits will disappear on a page reload.
 
 What would you like to do?
 
@@ -107,9 +108,45 @@ Assignments without grades can also have their grades edited. Just click the edi
 
 These assignments (with states of missing, incomplete, or excused - known as "exceptions" in Schoology lingo) are indicated by a colored hexagon taking the place of a score (full green = excused, half-filled orange = incomplete, and empty orange = missing). Their presence should not break the calculation of grades throughout the rest of the gradebook, but at this time **these assignments cannot be edited, dropped, or undropped.**
 
-# Dropping Assignments
+## Dropping Assignments
 
-# Calculating Minimum Grades
+"Dropping" assignments from the gradebook is a Schoology feature such that the lowest N assignments in a category won't be counted. Dropped assignments are logically equivalent to assignments that were never entered into the gradebook in the first place; dropping an assignment is logically equivalent to deleting an assignment. Dropped assignments display as having a strikethrough through the entire row.
+
+Schoology Plus allows you to simulate changes in what is dropped (e.g. undrop an assignment if you anticipate a lower-scoring assignment will be dropped instead).
+
+To start, ensure grade editing is enabled. Either right-click the assignment in question or click the three-dot ("kebab") menu on the right side of the assignment row. A context menu should appear. For a normal, undropped assignment, it should look similar to the following:
+
+![A Schoology Plus assignment context menu](https://i.imgur.com/KeYFddZ.png)
+
+> **Note:** For Schoology Plus added assignments, "Drop" will instead be "Delete." As discussed above, these operations are mathematically equivalent; the only difference is that normal dropped assignments can be undropped, whereas added assignments will disappear when deleted, and must be re-added.
+> 
+> The context menu for an Added Assignment looks something like this:
+> 
+> ![A Schoology Plus added assignment context menu](https://i.imgur.com/U5F5es4.png)
+
+### Dropping
+
+Click "Drop." The assignment will be dropped and no longer count towards your (simulated) grade, and the course and category grade displays will update accordingly.
+
+![A course with a simulated grade drop](https://i.imgur.com/TSs1J6L.png)
+
+Note that the assignment now displays like any other Schoology dropped assignment.
+
+> Schoology Plus "Added Assignment" assignment entries will disappear, instead of changing to a stricken-through display, when "Delete" is clicked.
+
+### Undropping
+
+Either right-click a dropped assignment or click the three-dot ("kebab") menu on the right side of its assignment row. A context menu like the following should open:
+
+![A dropped assignment's context menu](https://i.imgur.com/GSM2VxN.png)
+
+Click undrop. Its strikethrough line should disappear and it should be re-added to the gradebook. Its effects on the category and course grades will be recalculated.
+
+![A course with an undropped grade](https://i.imgur.com/vOKe01p.png)
+
+Note that even in cases where a drop is simulated (like this example), an undrop will not remove the grade modified **`!`** indicator.
+
+## Calculating Minimum Grades
 
 > Regardless of Schoology Plus hypothetical calculations and your unaltered Schoology cumulative average, your teacher always determines your final grade. Consult with your course syllabus to determine the grading policy that applies to you. No software is perfect; you should double-check Schoology Plus's results for important minimum grade calculations.
 >
