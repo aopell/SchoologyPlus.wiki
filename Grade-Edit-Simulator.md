@@ -83,7 +83,7 @@ Click the edit pencil next to the grade you want to edit. The grade will be high
 
 ![An assignment in the middle of being edited](https://i.imgur.com/Jw3irCI.png)
 
-Type in any number (e.g. `8`, or `11`), then **press enter** to edit the grade.
+Type in any number (e.g. `9`, `16`, or `0.5`), then **press enter** to edit the grade.
 
 Changes in the assignment, category, and course grades will be shown.
 
