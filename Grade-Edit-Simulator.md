@@ -1,6 +1,6 @@
 The grade simulation utilities in Schoology Plus let you calculate impacts to your grade in various hypothetical scenarios.
 
-Note that all references to grade editing herein only refer to a local, client-side simulated grade modification. Schoology Plus cannot change your actual course grade, and all Schoology Plus grade edits will disappear on a page reload.
+Note that all references to grade editing in this document and in Schoology Plus refer only to simulated grade changing that takes place on *your computer only*. Schoology Plus cannot change your actual course grade, and all Schoology Plus grade edits will disappear on a page reload.
 
 What would you like to do?
 
@@ -21,13 +21,13 @@ Once on the grades page, check the box labeled "Enable grade modification:"
 
 You can toggle this checkbox on and off until a grade is edited. After a grade is edited, attempting to disable this checkbox will reload the page (thus clearing all grade modifications).
 
-Note that all grades with simulated edits have an indicator (a circled **`!`**) of this status, so it is always clear they are not the real course grades.
+Note that all grades with simulated edits have an indicator (a circled **`!`**) of this status, so it is always clear they are not the real course grades. Also note that the "Course Grade" box at the bottom of the gradebook will always display your true course grade, and will never be modified by Schoology Plus.
 
 ![An (!) appears next to every modified grade](https://i.imgur.com/LjPOeH4.png)
 
 # Setting Grade Scales
 
-For use in calculating minimum grades as well as in displaying letter grades next to already-existing percentages, grading scales can be set in Course Options.
+For use in calculating minimum grades as well as in displaying letter grades next to already-existing percentages, grading scales can be set in Course Options. By default, Schoology Plus assigns a common 90% A, 80% B, etc. grading scale to each course for your convenience. It is important that you change this to match your course's grade cutoffs if they are different.
 
 To get to course options, you can either:
 - Right-click a course name in your gradebook, or
@@ -110,9 +110,9 @@ These assignments (with states of missing, incomplete, or excused - known as "ex
 
 # Dropping Assignments
 
-"Dropping" assignments from the gradebook is a Schoology feature such that the lowest N assignments in a category won't be counted. Dropped assignments are logically equivalent to assignments that were never entered into the gradebook in the first place; dropping an assignment is logically equivalent to deleting an assignment. Dropped assignments display as having a strikethrough through the entire row.
+"Dropping" assignments from the gradebook is a Schoology feature such that a certain number of the lowest scores in a category won't be counted. Dropped assignments essentially don't exist, and act as if they were never entered into the gradebook in the first place. Dropping an assignment produces the same result as your instructor deleting it. Dropped assignments display as having a strikethrough through the entire row.
 
-Schoology Plus allows you to simulate changes in what is dropped (e.g. undrop an assignment if you anticipate a lower-scoring assignment will be dropped instead).
+Schoology Plus allows you to both drop assignments that currently count towards your grade and undrop assignments that are currently dropped.
 
 To start, ensure grade editing is enabled. Either right-click the assignment in question or click the three-dot ("kebab") menu on the right side of the assignment row. A context menu should appear. For a normal, undropped assignment, it should look similar to the following:
 
@@ -154,7 +154,7 @@ Note that even in cases where a drop is simulated (like this example), an undrop
 
 Schoology Plus can calculate the grade you need on a single assignment (for instance, a final exam) to get (or keep) a desired overall letter grade, [as defined in Course Options](#Setting-Grade-Scales).
 
-To begin, make sure [grade editing is enabled](#Enabling-Grade-Editing).
+To begin, make sure [grade editing is enabled](#Enabling-Grade-Editing) and the grading scale [defined in Course Options](#Setting-Grade-Scales) matches the grading scale of your course.
 
 If the assignment for which you want to calculate a minimum grade does not already exist, [add it](#Adding-New-Assignments). The numerator you choose does not matter, but be sure to enter an accurate denominator.
 
