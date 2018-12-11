@@ -6,7 +6,7 @@ What would you like to do?
 * [Enable grade editing](#Enabling-Grade-Editing) (start here)
 * [Set a grading scale](#Setting-Grade-Scales) (define letter grade cutoffs)
 * [Add new assignments](#Adding-New-Assignments)
-* Edit existing assignments
+* [Edit existing assignments](#Editing-Existing-Assignments)
 * Drop an assignment
 * Find the grade you need on an assignment to get a desired grade
 
@@ -18,6 +18,7 @@ Once on the grades page, check the box labeled "Enable grade modification:"
 
 ![The grades page, with the enable grade modification checkbox highlighted](https://i.imgur.com/BhcX8jM.png)
 
+You can toggle this checkbox on and off until a grade is edited. After a grade is edited, attempting to disable this checkbox will reload the page (thus clearing all grade modifications).
 
 Note that all grades with simulated edits have an indicator (a circled **`!`**) of this status, so it is always clear they are not the real course grades.
 
@@ -52,6 +53,8 @@ Either by clicking the edit button (the pencil) next to the dash or by clicking 
 
 Ensure the dash is selected (usually indicated by a blue highlight - if it is not, try clicking near it and pressing Ctrl+A), then type your desired grade.
 
+### Entering the Grade
+
 Grades are entered as `numerator / denominator`. Use a denominator of zero to simulate adding extra-credit.
 
 Good examples:
@@ -65,3 +68,41 @@ After you type your grade, **press enter** to create the assignment.
 A new assignment will appear, a new "Add Assignment" row will appear, and the category and course grades will be updated to reflect what would change if that assignment was added.
 
 ![Added Assignment](https://i.imgur.com/d2GjQeb.png)
+
+## Editing Existing Assignments
+
+Changes to the grades of existing assignments can also be simulated. To start, ensure grade editing is enabled, and expand the category containing the assignment in question.
+
+![An expanded category, with edit pencils visible](https://i.imgur.com/C83AS04.png)
+
+*Editing assignment grades works regardless of whether the teacher has enabled letter grades for individual assignments (like in the example above, which shows `A 10 / 10`, or not, where only `10 / 10` would be shown). Once grades are edited, the individual assignment's letter grade will no longer be shown.*
+
+*You can also edit the existing grades of assignments added via Schoology Plus, which are always titled "Added Assignment," without having to delete and recreate them. Other than always being titled "Added Assignment," they behave identically to all other assignments.*
+
+Click the edit pencil next to the grade you want to edit. The grade will be highlighted, and you can type in a new grade.
+
+![An assignment in the middle of being edited](https://i.imgur.com/Jw3irCI.png)
+
+Type in any number (e.g. `8`, or `11`), then **press enter** to edit the grade.
+
+Changes in the assignment, category, and course grades will be shown.
+
+![A course gradebook after editing an assignment](https://i.imgur.com/whJbAwb.png)
+
+### Assignments Without Grades
+
+Assignments without grades can also have their grades edited. Just click the edit pencil icon, type in a numeric grade to replace the dash, and press enter as normal.
+
+![Editing a nograde assignment](https://i.imgur.com/9FFWN7u.png)
+
+> **Caveat:** Sometimes (most commonly in cases of a network error) the denominator for assignments without grades will not display (a dash will appear instead). Example:
+> 
+> ![A nograde assignment with no denominator](https://i.imgur.com/Ud07WpW.png)
+> 
+> In these cases, when you click the edit pencil, you will still be prompted to replace the dash, but you will need to enter a numerator *and* denominator, in [the same format as when adding new assignments](#Entering-the-Grade).
+
+### Missing, Incomplete, and Excused Assignments
+
+![An example of an assignment with an "exception"](https://i.imgur.com/G8D5sIa.png)
+
+These assignments (with states of missing, incomplete, or excused - known as "exceptions" in Schoology lingo) are indicated by a colored hexagon taking the place of a score (full green = excused, half-filled orange = incomplete, and empty orange = missing). Their presence should not break the calculation of grades throughout the rest of the gradebook, but at this time **these assignments cannot be edited, dropped, or undropped.**
