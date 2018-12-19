@@ -54,7 +54,7 @@ Either by clicking the edit button (the pencil) next to the dash or by clicking 
 
 Ensure the dash is selected (usually indicated by a blue highlight - if it is not, try clicking near it and pressing Ctrl+A), then type your desired grade.
 
-## Entering the Grade
+## Entering new Grades
 
 Grades are entered as `numerator / denominator`. Use a denominator of zero to simulate adding extra-credit.
 
@@ -80,19 +80,29 @@ Changes to the grades of existing assignments can also be simulated. To start, e
 
 *You can also edit the existing grades of assignments added via Schoology Plus, which are always titled "Added Assignment," without having to delete and recreate them. Other than always being titled "Added Assignment," they behave identically to all other assignments.*
 
-Click the edit pencil next to the grade you want to edit. The grade will be highlighted, and you can type in a new grade.
+Click the edit pencil next to the grade you want to edit. The grade will be highlighted, and you can type in a new grade to replace the old one.
 
 ![An assignment in the middle of being edited](https://i.imgur.com/Jw3irCI.png)
 
-Type in any number (e.g. `9`, `16`, or `0.5`), then **press enter** to edit the grade.
+## Replacing Existing Grades
 
+Multiple formats can be used to replace existing grade numerators in the gradebook.
+
+* Most obviously, a number. Numbers entered (e.g. `9`, `16`, or `0.5`) directly correspond to the number of points earned on the assignment.
+* A percentage. Percentages entered (e.g. `0%`, `100%`, `110%`, or `62.5%`) correspond to scoring that percentage on the assignment, and will become a numeric point value equal to the given percentage of the total points possible (as seen in the assignment's denominator). For instance, if you enter `75%` as the new numerator of a 20-point assignment, it is equivalent to entering 15 points.
+* [A letter grade, as defined in course options](#Setting-Grade-Scales). Letter grades (e.g. `A`, `B`, or `C` in the default grading scale) will be treated equivalently to their minimum percentage. For instance, in the default grading scale, if you enter `B`, it will be treated as 80%; on a 20-point assignment, this would be equivalent to entering 16 points.
+
+After any new numerator is entered and the edit saved, it will be converted to a number of points and displayed numerically.
+
+
+Once you type in a replacement grade, **press enter** to save the grade edit.
 Changes in the assignment, category, and course grades will be shown.
 
 ![A course gradebook after editing an assignment](https://i.imgur.com/whJbAwb.png)
 
 ## Assignments Without Grades
 
-Assignments without grades can also have their grades edited. Just click the edit pencil icon, type in a numeric grade to replace the dash, and press enter as normal.
+Assignments without grades can also have their grades edited. Just click the edit pencil icon, type in a [grade numerator](#Replacing-Existing-Grades) to replace the dash, and press enter as normal.
 
 ![Editing a nograde assignment](https://i.imgur.com/9FFWN7u.png)
 
@@ -100,7 +110,7 @@ Assignments without grades can also have their grades edited. Just click the edi
 > 
 > ![A nograde assignment with no denominator](https://i.imgur.com/Ud07WpW.png)
 > 
-> In these cases, when you click the edit pencil, you will still be prompted to replace the dash, but you will need to enter a numerator *and* denominator, in [the same format as when adding new assignments](#Entering-the-Grade).
+> In these cases, when you click the edit pencil, you will still be prompted to replace the dash, but you will need to enter a numerator *and* denominator, in [the same format as when adding new assignments](#Entering-new-Grades).
 
 ## Missing, Incomplete, and Excused Assignments
 
