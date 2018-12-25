@@ -116,7 +116,7 @@ Assignments without grades can also have their grades edited. Just click the edi
 
 ![An example of an assignment with an "exception"](https://i.imgur.com/G8D5sIa.png)
 
-These assignments (with states of missing, incomplete, or excused - known as "exceptions" in Schoology lingo) are indicated by a colored hexagon taking the place of a score (full green = excused, half-filled orange = incomplete, and empty orange = missing). Their presence should not break the calculation of grades throughout the rest of the gradebook, but at this time **these assignments cannot be edited, dropped, or undropped.**
+These assignments (with states of missing, incomplete, or excused - known as "exceptions" in Schoology lingo) are indicated by a colored hexagon taking the place of a score (full green = excused, half-filled orange = incomplete, and empty orange = missing). Their presence should not break the calculation of grades throughout the rest of the gradebook. When they are dropped, undropped, have their grade edited, have a minimum grade calculated, or have any other Schoology Plus action performed on them, **they will lose their exceptional status.** The exception hexagon will be replaced with the equivalent numerical score: for missing assignments, that's 0 points; for other exception states, that's a no grade `—` (as if no grade was entered). These replacements are **mathematically equivalent** to the original exception state, and should not change the numerics of the gradebook. After the exception status is replaced with the equivalent point status, Schoology Plus operations should work as on all other assignments.
 
 # Dropping Assignments
 
