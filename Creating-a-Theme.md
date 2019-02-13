@@ -4,6 +4,7 @@
 - [Color](#Color)
   - [Hue](#Hue)
   - [Custom Colors](#Custom-Colors)
+  - [Rainbow](#Rainbow)
 - [Logo](#Logo)
 - [Cursor](#Cursor)
 - [Icons](#Icons)
@@ -30,7 +31,7 @@ If you want to discard all changes to your theme, click the ![discard](https://m
 Every theme is **required** to have a name at least one character in length. The name of your theme is used for display and identification purposes only. Make it short and simple while still capturing the main features of your theme.
 
 ### Color
-There are two methods of setting the colors of the Schoology interface in your custom theme:
+There are three methods of setting the colors of the Schoology interface in your custom theme:
 #### Hue
 
 Pick a color hue if you want an interface with a simple set of similar colors. A hue is a number from 1 to 360 from the HSL (Hue-Saturation-Lightness) method of defining colors. The saturation and lightness values are fixed for each of the interface elements.
@@ -51,7 +52,7 @@ Use the custom colors setting to get more control over the colors of individual 
 1. Make sure the "Custom Colors" button is selected under "Color"
 2. Use the color selectors to select the following four interface colors:
     - Primary Color
-        - This is the main interface color, used for the  navigation bar and as the primary color for buttons and dialog boxes
+        - This is the main interface color, used for the navigation bar and as the primary color for buttons and dialog boxes
         - *This color should be dark enough that white text is visible on top of it*
     - Background Color
         - This color is the background of the settings dropdown button on the navigation bar, next to your name in the upper right
@@ -63,7 +64,38 @@ Use the custom colors setting to get more control over the colors of individual 
 
 Use the theme preview on the right side of the theme editor to see how changing each color affects the interface. 
 
-![Custom Colors Example](https://i.imgur.com/xRv8FN2.png)
+![Custom Colors Example](https://i.imgur.com/eXQljiq.png)
+
+#### Rainbow
+
+> **NOTE:** Rainbow colors are an ***advanced feature*** and have many complex components.
+
+Use rainbow colors to animate the colors of the Schoology interface. You can choose to animate any combination of the hue (base color), saturation (how intense the color is), and lightness (how bright the color is) of the interface color. For each of the components (hue, saturation, lightness) you can choose to either animate the component or keep it at a static value.
+
+**To animate a color component:**
+
+1. Check the "⬜ Animate" check box under the color component you wish to animate
+2. Use the sliders and check boxes to configure the following options about your animation:
+    - Animation Speed
+        - This slider controls how fast your color component animates, with higher values being a faster animation
+    - Range
+        - This controls the range of the animation
+        - For example, if you set the range of the Hue component from 0 to 55, the hue would cycle from red to yellow only instead of through the full color wheel
+    - Alternate
+        - If this is checked, when the animation reaches the end of the range, it will start going backwards from the end to the beginning of the range and continue to cycle back and forth through the range
+        - If this is not checked, when the animation reaches the end of the range it will reset back to the beginning of the range and continue
+    - Offset
+        - The offset allows each component to start at a different value
+        - For example: let's say you have a theme where you are animating both saturation and lightness across the full range (0-100) at the same speed. If you leave both offsets at 0, the saturation and lightness at any given time will be equal since they are animating at the same speed. By changing the offset of one of the components (for example, saturation) to 50, the saturation will always be 50 higher than the lightness.
+
+![Animated Colors Example](https://i.imgur.com/CZCGsVX.gif)
+
+**To keep a color component at a static value:**
+
+1. Ensure the "⬜ Animate" check box under the color component you wish to keep static is unchecked
+2. Use the "Value" slider to set the static value of the color component
+
+![Static Colors Example](https://i.imgur.com/Wdk2sIF.gif)
 
 ### Logo
 
@@ -76,9 +108,10 @@ There are three possible options for the logo:
 |Option|Preview|
 |------|-------|
 |Schoology Logo|![Schoology logo](https://i.imgur.com/y64kiCY.png)|
-|LAUSD Logo|![LAUSD logo](https://imgur.com/Mm7FXhD.png)|
+|New LAUSD Logo|![New LAUSD logo](https://imgur.com/NOuGRyZ.png)|
+|Old LAUSD Logo|![Old LAUSD logo](https://imgur.com/Mm7FXhD.png)|
 |Custom Image|See Below|
-> **NOTE:** The "Schoology Logo" image has a transparent background, while the "LAUSD Logo" image has an orange background as shown above.
+> **NOTE:** The "Schoology Logo" image has a transparent background, while both LAUSD logo images have a colored background as shown above.
 
 
 You can use your own custom image for your theme's logo. However, there are some restrictions. The image must have a size of exactly **160 pixels by 36 pixels**. If the image is a different size it may cause display issues.
@@ -91,7 +124,7 @@ You can use your own custom image for your theme's logo. However, there are some
 
 *An example of a (really ugly) custom logo:*
 
-![Custom Logo](https://i.imgur.com/mtyAB19.png)
+![Custom Logo](https://i.imgur.com/Zc6uoYc.png)
 
 ### Cursor
 You can set a custom image to replace your cursor when using your theme. The only restriction is that your image must be less than **128 pixels by 128 pixels**, otherwise your browser won't display it. In practice, you probably don't want any image larger than 32x32, and even that is still rather large for a mouse cursor.
