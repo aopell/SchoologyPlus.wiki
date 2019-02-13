@@ -88,7 +88,7 @@ Use rainbow colors to animate the colors of the Schoology interface. You can cho
         - The offset allows each component to start at a different value
         - For example: let's say you have a theme where you are animating both saturation and lightness across the full range (0-100) at the same speed. If you leave both offsets at 0, the saturation and lightness at any given time will be equal since they are animating at the same speed. By changing the offset of one of the components (for example, saturation) to 50, the saturation will always be 50 higher than the lightness.
 
-![Animated Colors Example](https://i.imgur.com/CZCGsVX.gif)
+![Animated Colors Example](https://imgur.com/04sHjL7.gif)
 
 **To keep a color component at a static value:**
 
