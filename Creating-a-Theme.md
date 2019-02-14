@@ -90,6 +90,11 @@ Use rainbow colors to animate the colors of the Schoology interface. You can cho
 
 **[Click here for a video example of all the options](https://imgur.com/04sHjL7.gif)**
 
+Notice:
+- The rate of colors changing increases when the speed is changed from 50 to 100
+- When the range is modified to start at 283, the colors only cycle from pink to red
+- When alternate is checked, the color no longer resets to pink after reaching red, and instead animates in the other direction, back to pink
+
 **To keep a color component at a static value:**
 
 1. Ensure the "⬜ Animate" check box under the color component you wish to keep static is unchecked
