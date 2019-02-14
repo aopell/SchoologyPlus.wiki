@@ -1,5 +1,3 @@
-# Features
-
 #### Contents
 - [Interface Improvements](#interface-improvements)
   - [Blue Theme](#blue-theme)
