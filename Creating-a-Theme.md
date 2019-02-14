@@ -82,8 +82,8 @@ Use rainbow colors to animate the colors of the Schoology interface. You can cho
         - This controls the range of the animation
         - For example, if you set the range of the Hue component from 0 to 55, the hue would cycle from red to yellow only instead of through the full color wheel
     - Alternate
-        - If this is checked, when the animation reaches the end of the range, it will start going backwards from the end to the beginning of the range and continue to cycle back and forth through the range
-        - If this is not checked, when the animation reaches the end of the range it will reset back to the beginning of the range and continue
+        - If this is not checked, when the animation reaches the end of the range it will loop back to the beginning of the range and start again
+        - If this is checked, the color animation will bounce back and forth through the range rather than looping back to the beginning
     - Offset
         - The offset allows each component to start at a different value
         - For example: let's say you have a theme where you are animating both saturation and lightness across the full range (0-100) at the same speed. If you leave both offsets at 0, the saturation and lightness at any given time will be equal since they are animating at the same speed. By changing the offset of one of the components (for example, saturation) to 50, the saturation will always be 50 higher than the lightness.
@@ -108,7 +108,7 @@ The logo is the image that is displayed in the upper left corner of the interfac
 
 > The default value for Logo is Schoology Logo, which is used in the default "Schoology Plus" theme
 
-There are three possible options for the logo:
+There are four possible options for the logo:
 
 |Option|Preview|
 |------|-------|
