@@ -18,13 +18,14 @@ Welcome to the Schoology Plus theme editor! You can create your own themes to st
 **How to create your own theme:**
 
 1. Open the theme editor (See [Accessing the Theme Editor](Accessing-the-Theme-Editor))
-2. Click the ![add](https://material.io/tools/icons/static/icons/baseline-add-24px.svg) "Create Theme" button. You are now in "edit mode".
-3. Modify the different options in the "Properties" section. More information on each one is listed below.
-4. When you're satisfied with the theme, click ![save](https://material.io/tools/icons/static/icons/baseline-save-24px.svg) "Save Theme" or ![check](https://material.io/tools/icons/static/icons/baseline-check-24px.svg) "Save and Apply"
+2. Click the ![add](https://material.io/tools/icons/static/icons/baseline-add-24px.svg) "New Theme" button
+3. Click the ![edit](https://material.io/tools/icons/static/icons/baseline-edit-24px.svg) "Create Theme" button. You are now in "edit mode".
+4. Modify the different options in the "Properties" section. More information on each one is listed below.
+5. When you're satisfied with the theme, click ![save](https://material.io/tools/icons/static/icons/baseline-save-24px.svg) "Save Theme" or ![check](https://material.io/tools/icons/static/icons/baseline-check-24px.svg) "Save and Apply"
 
 If you want to discard all changes to your theme, click the ![discard](https://material.io/tools/icons/static/icons/baseline-settings_backup_restore-24px.svg) "Discard Changes" button.
 
-![Video Tutorial](https://i.imgur.com/ZFObjaj.gif)
+![Video Tutorial](https://i.imgur.com/mXiGxM8.gif)
 
 ### Name
 
