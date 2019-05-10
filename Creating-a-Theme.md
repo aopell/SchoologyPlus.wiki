@@ -119,12 +119,12 @@ There are four possible options for the logo:
 > **NOTE:** The "Schoology Logo" image has a transparent background, while both LAUSD logo images have a colored background as shown above.
 
 
-You can use your own custom image for your theme's logo. However, there are some restrictions. The image must have a size of exactly **160 pixels by 36 pixels**. If the image is a different size it may cause display issues.
+You can use your own custom image for your theme's logo. The image should be **160 pixels by 36 pixels** or smaller. If the image is a different size it may cause display issues.
 
 **Using a custom image for your theme's logo:**
 
 1. Select the "Custom Image" option for logo
-2. Enter a direct link to the image in the "Logo Image URL" textbox
+2. Drag-and-drop, paste, or enter a direct link to the image in the "Logo Image URL" textbox
 3. Make sure your logo looks good in the preview pane!
 
 *An example of a (really ugly) custom logo:*
@@ -138,7 +138,7 @@ You can set a custom image to replace your cursor when using your theme. The onl
 
 **To use a custom cursor:**
 
-1. Enter a direct link to an image in the "Cursor Image URL" textbox under "Cursor"
+1. Drag-and-drop, paste, or enter a direct link to an image in the "Cursor Image URL" textbox under "Cursor"
 2. Make sure your cursor looks good in the preview pane!
 
 *The "Toy" theme uses a custom cursor*
@@ -168,7 +168,7 @@ When choosing the icon to display for a given course, Schoology Plus takes the f
 2. Select the "THEME ICONS" tab in the preview pane
 3. Click the ![add](https://material.io/tools/icons/static/icons/baseline-add-24px.svg) "Add New" button on the right side
 4. Enter a regular expression into the box labeled "Class Name Pattern" in the "Class Name Regular Expression" column
-5. Enter a direct image link into the "Icon URL" box
+5. Drag-and-drop, paste, or enter a direct link to an image into the "Icon URL" box
 6. If done correctly, a preview of your icon should appear to the right of the URL in the "Icon" column
 
 ![Video Tutorial](https://i.imgur.com/eJxjtAB.gif)
