@@ -1,3 +1,8 @@
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+---
+
 **To import a theme shared with you:**
 
 1. Copy the full text of the theme
