@@ -1,3 +1,8 @@
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+---
+
 **To edit an existing theme:**
 
 1. Identify the theme you would like to edit in the theme list
