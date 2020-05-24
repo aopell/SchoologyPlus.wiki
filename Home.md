@@ -1,1 +1,4 @@
-This wiki has been deprecated, please see [our website for documentation](https://schoologypl.us/docs).
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+---
