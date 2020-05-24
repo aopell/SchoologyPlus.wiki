@@ -1,3 +1,8 @@
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+---
+
 **To share a theme:**
 > *Note: Default themes cannot be shared*
 
