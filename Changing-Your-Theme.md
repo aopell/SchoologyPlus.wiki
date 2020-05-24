@@ -1,3 +1,8 @@
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+---
+
 **To change your theme:**
 
 1. Identify the theme you want to change to
