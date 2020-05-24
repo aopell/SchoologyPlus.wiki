@@ -1,3 +1,8 @@
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/features) to see the latest documentation***
+---
+
 #### Contents
 - [Features](#features)
   - [Interface Improvements](#interface-improvements)
