@@ -1,6 +1,6 @@
 ---
 ### ***The documentation on this wiki is deprecated***
-### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+### ***Please [visit our website](https://schoologypl.us/docs/grades) to see the latest documentation***
 ---
 
 The "what-if" grade utilities in Schoology Plus let you calculate impacts to your grade in various hypothetical scenarios.
