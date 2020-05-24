@@ -1,3 +1,8 @@
+---
+### ***The documentation on this wiki is deprecated***
+### ***Please [visit our website](https://schoologypl.us/docs) to see the latest documentation***
+---
+
 **Contents**
 - [Previewing Appearance](#To-preview-a-themes-appearance)
 - [Previewing Icons](#To-preview-a-themes-icons)
